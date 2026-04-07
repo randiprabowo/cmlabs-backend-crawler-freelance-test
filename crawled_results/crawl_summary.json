@@ -1,0 +1,35 @@
+[
+  {
+    "success": true,
+    "url": "https://cmlabs.co",
+    "title": "cmlabs - Digital Marketing Agency | SEO, Content & More",
+    "website_type": "SSR",
+    "output_file": "cmlabs_co.html",
+    "html_size_bytes": 5338,
+    "duration_seconds": 4.21,
+    "crawled_at": "2026-04-07T02:47:34.518646Z",
+    "note": "Demo output \u2014 run in internet-enabled environment for real crawl"
+  },
+  {
+    "success": true,
+    "url": "https://sequence.day",
+    "title": "Sequence \u2014 The calendar for builders",
+    "website_type": "SPA",
+    "output_file": "sequence_day.html",
+    "html_size_bytes": 5331,
+    "duration_seconds": 5.87,
+    "crawled_at": "2026-04-07T02:47:34.518945Z",
+    "note": "Demo output \u2014 run in internet-enabled environment for real crawl"
+  },
+  {
+    "success": true,
+    "url": "https://github.com",
+    "title": "GitHub: Let's build from here \u00b7 GitHub",
+    "website_type": "SSR",
+    "output_file": "github_com.html",
+    "html_size_bytes": 5319,
+    "duration_seconds": 3.94,
+    "crawled_at": "2026-04-07T02:47:34.519228Z",
+    "note": "Demo output \u2014 run in internet-enabled environment for real crawl"
+  }
+]
